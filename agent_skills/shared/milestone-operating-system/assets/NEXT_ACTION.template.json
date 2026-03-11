@@ -1,0 +1,14 @@
+{
+  "updatedAt": "",
+  "from": "",
+  "to": "",
+  "taskId": "",
+  "objective": "",
+  "allowedActions": [],
+  "requiredOutputs": [],
+  "validation": [],
+  "blockingIssues": [],
+  "files": [],
+  "commands": [],
+  "status": "ready"
+}
